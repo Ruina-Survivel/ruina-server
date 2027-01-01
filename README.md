@@ -1,9 +1,9 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Ruina-Survivel/ruina-releases/main/.github/capa.jpg" alt="RUÍNA" width="100%"></p>
 
-# RUÍNA — servidor da comunidade
+# RUÍNA: servidor da comunidade
 
 <p align="center">
-  <a href="https://ruina-omega.vercel.app"><b>Jogar no navegador</b></a> ·
+  <a href="https://ruinagame.cc"><b>Site oficial</b></a> ·
   <a href="https://github.com/Ruina-Survivel/ruina-releases/releases"><b>Baixar</b></a> ·
   <a href="https://github.com/Ruina-Survivel"><b>Ruina-Survivel</b></a>
 </p>
